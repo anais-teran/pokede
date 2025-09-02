@@ -1,0 +1,12 @@
+[
+    {"id": 1, "nombre": "Bulbasaur", "tipo": ["Planta", "Veneno"], "imagen": "static/images/bulbasaur.png"},
+    {"id": 4, "nombre": "Charmander", "tipo": ["Fuego"], "imagen": "static/images/charmander.png"},
+    {"id": 7, "nombre": "Squirtle", "tipo": ["Agua"], "imagen": "static/images/squirtle.png"},
+    {"id": 25, "nombre": "Pikachu", "tipo": ["Eléctrico"], "imagen": "static/images/pikachu.png"},
+    {"id": 39, "nombre": "Jigglypuff", "tipo": ["Normal", "Hada"], "imagen": "static/images/jigglypuff.png"},
+    {"id": 52, "nombre": "Meowth", "tipo": ["Normal"], "imagen": "static/images/meowth.png"},
+    {"id": 133, "nombre": "Eevee", "tipo": ["Normal"], "imagen": "static/images/eevee.png"},
+    {"id": 150, "nombre": "Mewtwo", "tipo": ["Psíquico"], "imagen": "static/images/mewtwo.png"},
+    {"id": 151, "nombre": "Mew", "tipo": ["Psíquico"], "imagen": "static/images/mew.png"},
+    {"id": 6, "nombre": "Charizard", "tipo": ["Fuego", "Volador"], "imagen": "static/images/charizard.png"}
+]

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pokédex</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 style="display: flex; align-items: center; justify-content: center; gap: 12px;">
+            <img src="/static/images/pokeball.png" alt="Pokébola" style="width:40px; height:40px; vertical-align:middle;">
+            Pokédex
+        </h1>
+        {% if mostrar_lista and pokemones %}
+            <div class="pokedex-list">
+                {% for p in pokemones %}
+                    <div class="pokemon-card">
+                        <h2>#{{ p.id }} - {{ p.nombre }}</h2>
+                        <img src="/{{ p.imagen }}" alt="{{ p.nombre }}" class="pokemon-img">
+                        <p>Tipo: {{ p.tipo | join(', ') }}</p>
+                        <a href="/pokemon/{{ p.id }}">Ver detalles</a>
+                    </div>
+                {% endfor %}
+            </div>
+        {% elif not mostrar_lista and pokemon %}
+            <div class="pokemon-card">
+                <h2>#{{ pokemon.id }} - {{ pokemon.nombre }}</h2>
+                <img src="/{{ pokemon.imagen }}" alt="{{ pokemon.nombre }}" class="pokemon-img">
+                <p>Tipo: {{ pokemon.tipo | join(', ') }}</p>
+            </div>
+        {% else %}
+            <h2>Bienvenido a la Pokédex</h2>
+            <p>Visita <a href="/pokemon">/pokemon</a> para ver todos los Pokémon.</p>
+            <p>Ejemplo: <a href="/pokemon/pikachu">/pokemon/pikachu</a> o <a href="/pokemon/25">/pokemon/25</a></p>
+        {% endif %}
+    </div>
+</body>
+</html>
